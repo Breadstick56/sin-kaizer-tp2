@@ -1,0 +1,20 @@
+.bg {
+  background-image: url(../../assets/img/congelateur.png);
+  position: fixed;
+  background-size: cover;
+  background-position: center;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+h1 {
+  font-family: "adlam display";
+  text-align: center;
+  color: aqua;
+  padding: 10px 10px;
+  background-color: blue;
+  border-radius: 5px;
+}
